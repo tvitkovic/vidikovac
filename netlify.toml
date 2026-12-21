@@ -1,5 +1,5 @@
 # Vidikovac — dnevni brifing
-# Funkcije (netlify/functions) dohvaćaju izvore svaki sat i spremaju izdanja u Netlify Blobs.
+# Funkcije (netlify/functions) dohvaćaju izvore samo kad u aplikaciji izabereš Osvježi i spremaju izdanja u Netlify Blobs.
 # Napomena: "drag & drop" deploy ne podržava funkcije — koristi GitHub ili Netlify CLI (vidi README.md).
 
 [build]
